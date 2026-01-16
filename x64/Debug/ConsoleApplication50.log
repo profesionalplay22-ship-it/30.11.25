@@ -1,0 +1,12 @@
+﻿  Array.cpp
+  ConsoleApplication50.cpp
+  String.cpp
+  Generating Code...
+C:\Users\admin\source\repos\ConsoleApplication50\ConsoleApplication50\ConsoleApplication50.cpp(41,33): error C2039: 'min': is not a member of 'Array'
+      C:\Users\admin\source\repos\ConsoleApplication50\ConsoleApplication50\Array.h(4,7):
+      see declaration of 'Array'
+  
+C:\Users\admin\source\repos\ConsoleApplication50\ConsoleApplication50\ConsoleApplication50.cpp(42,33): error C2039: 'max': is not a member of 'Array'
+      C:\Users\admin\source\repos\ConsoleApplication50\ConsoleApplication50\Array.h(4,7):
+      see declaration of 'Array'
+  
